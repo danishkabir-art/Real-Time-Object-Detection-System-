@@ -1,0 +1,9 @@
+# Neural Vision — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+flask>=3.0.0
+flask-cors>=4.0.0
+ultralytics>=8.0.0       # YOLOv8 (auto-downloads model weights)
+opencv-python>=4.8.0     # Webcam capture + frame processing
+numpy>=1.24.0
+Pillow>=10.0.0
